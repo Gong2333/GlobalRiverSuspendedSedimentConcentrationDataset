@@ -1,0 +1,2 @@
+# Global-River-Suspended-Sediment-Concentration-SSC-Dataset-1984-2024-
+This repository provides a global river suspended sediment concentration (SSC) dataset for 1984–2024, derived from multi-sensor satellite observations (Landsat 5/7/8 and Sentinel-2) and in situ measurements using machine learning.  The dataset supports the analysis of long-term annual and monthly SSC variations across global river reaches.
